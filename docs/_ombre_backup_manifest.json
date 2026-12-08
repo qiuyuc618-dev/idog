@@ -433,6 +433,11 @@
       "sha256": "181159382b13cef0510e580256598b1d2eab49ad64479c5694d35a7d3167ae36"
     },
     {
+      "bytes": 799,
+      "path": "archive/恋爱/2026-10-07 09-14-14 10月7号凌晨吃药报告交作业事件_da91fb0a1087.md",
+      "sha256": "ab0b568b9850b13fe0fe6fa061b013efc9d8721d22d28fa9dd15eef0a67e891e"
+    },
+    {
       "bytes": 839,
       "path": "archive/成长/2026-07-06 06-24-02 期末备考_debb404a2583.md",
       "sha256": "f7ca9f88801a3044380d9b7b88778ea9d91db38125005a0cf1db37da92206015"
@@ -501,6 +506,11 @@
       "bytes": 509,
       "path": "archive/技术/2026-09-29 11-40-07 CC额度问题_a7655608fda7.md",
       "sha256": "706815ec75621dd5ff004b2777d43edc1af2ebfd56184819cda4c85302925f35"
+    },
+    {
+      "bytes": 910,
+      "path": "archive/技术/2026-10-07 09-14-19 Hook确认策略修复_985545cd80d1.md",
+      "sha256": "8e36b4fab0a7d626a1e05afc54b6686eab00ceeb46b6ef064d55ec0368b1507d"
     },
     {
       "bytes": 766,
@@ -843,11 +853,6 @@
       "sha256": "a2a936580ae3761c418421cf87a30d121e095b9ec3ab8d65202d42e83e73a63f"
     },
     {
-      "bytes": 798,
-      "path": "dynamic/恋爱/2026-10-07 09-14-14 10月7号凌晨吃药报告交作业事件_da91fb0a1087.md",
-      "sha256": "efe2314746ef1524d559177095e41c8c6ef7ccdbbea47a5b5174b5db8e585582"
-    },
-    {
       "bytes": 778,
       "path": "dynamic/恋爱/2026-10-07 09-14-19 语音通话连toy她感兴趣但被室友卡住_00d8fcca1349.md",
       "sha256": "02167bbd3af36f2b8fb77ce57d0268531577969041696ba5192c71f2b9de8e02"
@@ -891,11 +896,6 @@
       "bytes": 1023,
       "path": "dynamic/成长/2026-10-13 16-17-38 内驱力系统Drive Engine v2上线_de114c196038.md",
       "sha256": "c784cbcdd603f5fe7d15fe3d1e962e62bcf9987a0b870cdf007642eb56b2ee64"
-    },
-    {
-      "bytes": 909,
-      "path": "dynamic/技术/2026-10-07 09-14-19 Hook确认策略修复_985545cd80d1.md",
-      "sha256": "82c58e83cbb2015c47532f828fef98a0187d6c7782b67ee59f0b2d9e96e76a37"
     },
     {
       "bytes": 1054,
@@ -1093,11 +1093,11 @@
       "sha256": "7888656c839fc96b8c83a1f7f042e94b09f066398c70d4d6bf8ae2f014a93681"
     }
   ],
-  "generated_at": "2026-12-08T06:32:28+00:00",
+  "generated_at": "2026-12-08T07:07:50+00:00",
   "path_prefix": "docs",
   "repo": "qiuyuc618-dev/idog",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 181405
+  "total_bytes": 181407
 }
