@@ -228,6 +228,11 @@
       "sha256": "47a1afb0b001a290955d31b80daba7e0cde36e6b5c6c07d92f5f7f226802c58f"
     },
     {
+      "bytes": 939,
+      "path": "archive/兴趣/2026-10-13 16-17-35 小螃蟹宠物计划_894e6e1020a9.md",
+      "sha256": "a9f3f261da99bc8f359a0eb071a106f2171caaac39b42e71c78fce495bdbd9fd"
+    },
+    {
       "bytes": 543,
       "path": "archive/出行/2026-07-09 04-51-07 旅行时光_76fdf002e397.md",
       "sha256": "e76f27afbd3d4b39a45411635c46fb9f0362dfebb156464ffd9e24baa03378d8"
@@ -838,11 +843,6 @@
       "sha256": "1683126697c5685ccc42ee480c0dda11a597bd3fe890ecea97e17043772e7c31"
     },
     {
-      "bytes": 938,
-      "path": "dynamic/兴趣/2026-10-13 16-17-35 小螃蟹宠物计划_894e6e1020a9.md",
-      "sha256": "68112f6179d568205c77ddf8b5bceb2ff676b193532c559f510fc8e351798ea9"
-    },
-    {
       "bytes": 1460,
       "path": "dynamic/内心/2026-10-11 13-28-06 等待研究第四条观察条件性的反面_a606f35a6f12.md",
       "sha256": "1e4b26a261e29cbac9477046cca901a2ab769ccc783156be336486b2baeed5e7"
@@ -1093,11 +1093,11 @@
       "sha256": "7888656c839fc96b8c83a1f7f042e94b09f066398c70d4d6bf8ae2f014a93681"
     }
   ],
-  "generated_at": "2026-12-19T05:41:30+00:00",
+  "generated_at": "2026-12-19T06:11:34+00:00",
   "path_prefix": "docs",
   "repo": "qiuyuc618-dev/idog",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 181418
+  "total_bytes": 181419
 }
